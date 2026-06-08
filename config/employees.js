@@ -23,7 +23,7 @@ const EMPLOYEES = [
     { id: "MLUC", prenom: "Mathéo", nom: "Lucak", email: "m.lucak@shinken-solutions.com", managerId: "MLUC", token: "af47119edaeb5914893947f074f9bd01" },
     { id: "FCLA", prenom: "Françis", nom: "Claricia", email: "f.claricia@shinken-solutions.com", managerId: "BMAR", token: "bbe3cc29808642b2c2cbfb837d48dd12" },
     { id: "CVIC", prenom: "César", nom: "Victor", email: "c.victor@shinken-solutions.com", managerId: "MLUC", token: "3a09683c5f04eb737a352eec125399cd" },
-    { id: "SDUR", prenom: "Sami", nom: "Durand", email: "s.durand@shinken-solutions.com", managerId: "GSOU", token: "154a9b55e6d9e568deaf1d7ef594c423" },
+    { id: "SDUR", prenom: "Samy", nom: "Durand", email: "s.durand@shinken-solutions.com", managerId: "GSOU", token: "154a9b55e6d9e568deaf1d7ef594c423" },
     { id: "LPOR", prenom: "Lukas", nom: "Portier", email: "l.portier@shinken-solutions.com", managerId: "BMAR", token: "070fbdede4fefd1cc110d4d60330c91d" },
     { id: "LVEL", prenom: "Lucas", nom: "Vellin-Patche", email: "l.vellin-patche@shinken-solutions.com", managerId: "GSOU", token: "01b87d91f910ab9872d23e6e28785d0e" },
     { id: "CDAV", prenom: "Chloé", nom: "David", email: "c.david@shinken-solutions.com", managerId: "BMAR", token: "a701d0e9b7b3823bf53d0b4d59bcec1f" },
