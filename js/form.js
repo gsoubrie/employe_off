@@ -106,9 +106,9 @@ function createPeriodeForm ( prefix ) {
         onDebutChange () {
             const dVal = el( "debut" ).value;
             if ( dVal ) {
-                const next = new Date( dVal );
+                const next = new Date( dVal + "T00:00" );
                 next.setDate( next.getDate() + 1 );
-                el( "fin" ).min = next.toISOString().slice( 0, 10 );
+                el( "fin" ).min = dateToStr( next );
             }
             else {
                 el( "fin" ).min = "";

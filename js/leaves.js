@@ -105,7 +105,7 @@ function calculateDays ( debut, fin, periodeDebut, periodeFin ) {
     const cur = new Date( debut + "T00:00" );
     while ( cur <= d2 ) {
         const dow     = cur.getDay();
-        const dateStr = cur.toISOString().slice( 0, 10 );
+        const dateStr = dateToStr( cur );
         if ( dow !== 0 && dow !== 6 && !isFerie( dateStr ) ) {
             if ( dateStr === debut ) {
                 total += periodeValue( periodeDebut );
@@ -237,7 +237,7 @@ function renderLeaveItem ( leave, { showActions = false, onApprove, onReject } =
     const emp    = getEmployeeById( leave.employeeId );
     const person = emp || { prenom: leave.employeeName.split( " " )[ 0 ], nom: leave.employeeName.split( " " )[ 1 ] || "" };
     const nb     = leave.nbJours || dayCount( leave.debut, leave.fin );
-    const today  = new Date().toISOString().slice( 0, 10 );
+    const today  = dateToStr( new Date() );
     const past   = leave.fin < today;
     
     const showPeriode = (leave.periodeDebut && leave.periodeDebut !== "Journée") || (leave.periodeFin && leave.periodeFin !== "Journée");
@@ -269,7 +269,7 @@ function renderLeaveItem ( leave, { showActions = false, onApprove, onReject } =
 
 // ── Stats ─────────────────────────────────────────────────────
 function computeStats ( leaves ) {
-    const today = new Date().toISOString().slice( 0, 10 );
+    const today = dateToStr( new Date() );
     return {
         total   : leaves.length,
         pending : leaves.filter( ( l ) => l.status === "pending" ).length,

@@ -96,6 +96,15 @@ function dayCount(debut, fin) {
   return Math.round((new Date(fin) - new Date(debut)) / 86400000) + 1;
 }
 
+// Convertit un objet Date en "YYYY-MM-DD" en heure locale
+// (toISOString() convertirait en UTC et décalerait d'un jour en France)
+function dateToStr(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
 // Affiche le banner si Firebase n'est pas configuré
 function checkFirebaseBanner() {
   const banner = document.getElementById("firebase-banner");
